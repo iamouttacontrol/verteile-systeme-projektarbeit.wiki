@@ -1,0 +1,7 @@
+**Zielsetzung**
+Das Projektziel ist die Entwicklung eines innovativen Mashups, das als polyglottes Chat-System fungiert. Dieses System ermöglicht es mehreren Teilnehmern, gleichzeitig über ein Webinterface zu kommunizieren, wobei jeder Nutzer die Möglichkeit hat, die Kommunikation in seiner bevorzugten Sprache zu führen.
+
+**Kernfunktionen**
+* Mehrsprachige Schnittstelle: Erlaubt Nutzern, ihre bevorzugte Sprache zu wählen, sodass Nachrichten automatisch übersetzt werden.
+* Integrierter Chatbot: Beantwortet Nutzerfragen und nimmt interaktiv am Gespräch teil.
+* Sentiment-Analyse: Analysiert die emotionale Tendenz von Nachrichten, um die Stimmung im Chat zu visualisieren und die Stimmung des Bots anzupassen
